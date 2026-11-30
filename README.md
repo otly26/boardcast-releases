@@ -11,7 +11,8 @@ Ang installer ay isang `.exe` na file sa ilalim ng **Assets** ng bawat release.
 
 | Bersyon | File | Petsa |
 |---|---|---|
-| **2.4.6** | **`BOARDCAST_Setup_2.4.6.exe`** (247.6 MB) | **2026-11-16** |
+| **2.4.7** | **`BOARDCAST_Setup_2.4.7.exe`** (249.7 MB) | **2026-12-01** |
+| 2.4.6 | `BOARDCAST_Setup_2.4.6.exe` (247.6 MB) | 2026-11-16 |
 | 2.4.5 | `BOARDCAST_Setup_2.4.5.exe` (247.6 MB) | 2026-11-12 |
 | 2.4.4 | `BOARDCAST_Setup_2.4.4.exe` (247.5 MB) | 2026-11-10 |
 | 2.4.3 | `BOARDCAST_Setup_2.4.3.exe` (247.5 MB) | 2026-11-10 |
@@ -184,6 +185,29 @@ Ihihiwalay ng installer ang mga user file mo — hindi nito binubura ang `bgm/`,
 stations, radio at Library state). Gayunman, mag-backup pa rin bago mag-upgrade.
 
 ## 📝 Mga bersyon
+
+### 2.4.7 — 2026-12-01
+
+- **Downloader: pumili ng search source:** bagong **Source** na radio button sa
+  tabi mismo ng search box — **YouTube Music** (default) o **YouTube**.
+  Nakikita agad ang pinili bago pa pindutin ang Search, at may voice
+  announcement kapag pinalitan.
+  - **YouTube Music** — art tracks lang (Topic) ang inililista, gaya ng dati:
+    malinis na album audio na walang intro, outro o boses sa dulo.
+  - **YouTube** — ang parehong listahan na lumalabas kapag naghanap sa YouTube
+    mismo, kaya kasama ang music video, lyric video at ordinaryong upload
+    kapag iyon ang kailangan.
+  - Pareho pa rin ang 25-resulta na limitasyon, ang preview, at ang download
+    at save flow sa Playlist, sa sounds at sa bgm.
+- **Radio: mas maraming gumaganang PH station:** **13 na sirang stream address**
+  ang pinalitan ng gumaganang official address ng parehong istasyon — Win Radio
+  Valencia, Gensan City, iFM Iloilo, FMR Camiguin, Love Radio Kalibo, Easy Rock
+  Bacolod at Baguio, Home Radio Davao, Magic 89.9, Extreme Online Radio, at
+  Brigada Iligan at Zamboanga. Pangalan, lugar at tags ng bawat row ay hindi
+  binago — ang stream address lang ang itinama, kaya walang nadobleng station.
+
+`BOARDCAST_Setup_2.4.7.exe` — 249.7 MB (261,835,606 bytes), SHA-256
+`5e236d6a2828bd4173d72c7f15f036df6955687dfd65e7280894a5a9fbc15388`.
 
 ### 2.4.6 — 2026-11-16
 
